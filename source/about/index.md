@@ -19,6 +19,19 @@ tags:
 
 ## 我的产品
 
+目前一共 8 个，全部免费可用，从在线小工具到 App 都有，共同点只有一条：**解决我自己真实遇到的麻烦。**
+
+| 产品 | 形态 | 一句话 |
+|---|---|---|
+| [云智乔 · 在线工具集](https://yunzhiqiao.site/) | 网页 / 微信小程序 | 免费在线小工具，打开即用 |
+| [云智乔 · 自动化工具](https://yunzhiqiao.site/auto) | 网页 | 零基础的数据采集，一键采集、自动执行 |
+| [Getting Better](https://yunzhiqiao.site/getting-better) | Android / iOS | 闭环英语学习 + AI 口语陪练 |
+| [云智听](https://yunzhiqiao.site/audio-tools) | Android / iOS | 本地录音 + AI 实时转写，数据不上传 |
+| [智提词](https://yunzhiqiao.site/voice-over) | Android / iOS | 只在本机跑的提词器，专治口播忘词 |
+| [遛狗么](https://yunzhiqiao.site/dog) | 网页 | 约伴遛狗，看清附近现在谁在遛 |
+| [闪光相册](https://apps.apple.com/app/id6828331923) | iOS | 一次只看一张照片，删图不再下决心 |
+| [动解 MoveKey](https://apps.apple.com/app/id6828331738) | iOS | 用运动换屏幕时间，做完动作才解锁 App |
+
 ### 云智乔 - 实用在线工具集合
 
 [云智乔 - 实用在线工具集合](https://yunzhiqiao.site/)  
@@ -26,13 +39,46 @@ tags:
 一个免费的在线工具集合网站，持续收录和开发各类实用小工具，帮你提升日常工作效率。无需注册，打开即用。同时也有对应的**微信小程序**，搜索 **「云智乔」** 即可使用。
 
 ### 自动化采集工具
- [自动化采集工具](https://yunzhiqiao.site/auto)
 
-面向零基础用户的数据采集工具。一键采集、自动执行，让数据采集变得简单，不需要写代码也能高效获取数据。
+[自动化采集工具](https://yunzhiqiao.site/auto)
 
-### Getting Better - 英语学习App
-[Getting Better - 英语学习App](https://yunzhiqiao.site/getting-better)
-为普通人打造的闭环英语学习应用。覆盖单词、语法、句式学习，还有AI智能会话练习，帮你在真实场景中提升口语。Android / iOS 双端免费下载。
+面向零基础用户的数据采集工具。一键采集、自动执行，让数据采集变得简单，不需要写代码也能高效获取数据。小白提效利器，效率翻倍。
+
+### Getting Better - 英语学习 App
+
+[Getting Better - 英语学习 App](https://yunzhiqiao.site/getting-better)
+
+为普通人打造的闭环英语学习应用。覆盖单词、语法、句式学习，还有 AI 智能会话练习，帮你在真实场景中提升口语。Android / iOS 双端免费下载。
+
+### 云智听 - 语音转写 App
+
+[云智听](https://yunzhiqiao.site/audio-tools)
+
+智能语音转写 App：本地录音 + AI 实时转文字，**数据不上传**，隐私安全有保障。支持后台录音识别、全局悬浮按钮、音频与视频转文字，适合会议记录、采访转写、课程录音。Android / iOS 双端免费下载。
+
+### 智提词 - 提词器
+
+[智提词](https://yunzhiqiao.site/voice-over)
+
+一款只在本机运行的提词器，专为短视频口播、直播和课程录制设计。相机提词、提词板、悬浮提词三种方式覆盖所有拍摄场景；滚动速度、字号、配色、镜像翻转、循环播放、开拍倒计时全参数可调。台词与录制内容只留在这台设备上，不上传，无广告、无统计 SDK。支持简体中文、繁体中文、English、日本語、한국어。
+
+### 遛狗么 - 约伴遛狗 App
+
+[遛狗么](https://yunzhiqiao.site/dog)
+
+把「什么时候、去哪儿、和谁一起遛狗」说清楚的约伴应用。打开地图就能看到附近现在能遛的遛狗点，按时间范围和距离筛选；可以发布一支队伍约好集合时间，也可以报名加入别人排好的队伍——几点开始、几个人、已报名几人、距离多远，队伍卡片上一眼看得到。位置只公开到公园、绿道这类公共遛狗点，不会出现住址。
+
+### 闪光相册 - iOS
+
+[闪光相册（App Store）](https://apps.apple.com/app/id6828331923)
+
+相册该轻一点了。它一次只给你看一张照片：保留、待删除、跳过。每天几分钟，不用下决心，也不会删错——**没有你确认，一张都不会消失。**
+
+### 动解 MoveKey - iOS
+
+[动解 MoveKey（App Store）](https://apps.apple.com/app/id6828331738)
+
+用运动换屏幕时间。做完开合跳、俯卧撑，才解锁你锁定的 App；1 个动作换 1 分钟，22 种训练由摄像头 AI 现场计数，画面只在本机处理。
 
 ## 这个博客
 

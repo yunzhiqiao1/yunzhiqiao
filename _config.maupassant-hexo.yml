@@ -96,6 +96,9 @@ menu:
   - page: home
     directory: .
     icon: fa-home
+  - page: aitools
+    directory: ai-tools/
+    icon: fa-flask
   - page: archive
     directory: archives/
     icon: fa-archive
